@@ -1,0 +1,12 @@
+	Document of repair car
+Client first name: Natalia
+Client second name: Hrytsenko
+Date of works: 09.12.2024
+Car information
+Brand: Kia
+Model: Sportage
+Number: AX1234BA
+VIN number: KNAPN81AMJ7123456
+Mileage car: 312451
+Text of works: change brakes
+Price: 100

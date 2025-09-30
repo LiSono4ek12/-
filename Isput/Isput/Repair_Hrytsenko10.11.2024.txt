@@ -1,0 +1,12 @@
+	Document of repair car
+Client first name: Natalia
+Client second name: Hrytsenko
+Date of works: 10.11.2024
+Car information
+Brand: Kia
+Model: Sportage
+Number: AX1234BA
+VIN number: KNAPN81AMJ7123456
+Mileage car: 542136
+Text of works: change oil in motor and gear box
+Price: 200

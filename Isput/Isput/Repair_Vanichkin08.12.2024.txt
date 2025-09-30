@@ -1,0 +1,12 @@
+	Document of repair car
+Client first name: Vanya
+Client second name: Vanichkin
+Date of works: 08.12.2024
+Car information
+Brand: BMW
+Model: 340
+Number: BX5638LI
+VIN number: WBA5U7109M7A12345
+Mileage car: 12345
+Text of works: change oil in motor and gear box
+Price: 400

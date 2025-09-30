@@ -1,0 +1,12 @@
+	Document of repair car
+Client first name: Natalia
+Client second name: Hrytsenko
+Date of works: 19.01.2025
+Car information
+Brand: Kia
+Model: Sportage
+Number: AX1234BA
+VIN number: KNAPN81AMJ7123456
+Mileage car: 245879
+Text of works: repair motor
+Price: 500
